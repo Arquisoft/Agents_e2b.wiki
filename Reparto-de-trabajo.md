@@ -1,4 +1,3 @@
-# Reparto de trabajo
 ## Documentacion Entregable 2
 ### Pelayo:
 * Stakeholders
